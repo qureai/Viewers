@@ -1,0 +1,6 @@
+# Default ownership; specific rules below take precedence.
+* @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
+
+# Review required for workflow and ownership policy changes.
+/.github/workflows/ @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
+/.github/CODEOWNERS @aayushostwal @alenabraham-qure @qure-aditya @anshulchauhan2103
